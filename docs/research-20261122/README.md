@@ -5,6 +5,7 @@
 ## 現行網站主頁面
 - `index.html`：文獻版／專利版／CPC 版三大資料入口與教學總覽
 - `literature.html`：文獻資料、明示功能配對／共現、低整合、Burt ES／Constraint
+- `literature-30.html`：30 篇代表性結構洞文獻清冊；另附機器可讀 CSV，逐筆標示 DOI、來源、版本、授權、下載狀態與雜湊
 - `patent.html`：專利引用、公司引用、兩種不同 O/E 估計對象、零模型、群別限制度
 - `cpc.html`：CPC 分類、歷史 8/42 與本輪 7/42 區別、共分類 5,000 次零模型、19/32 低限制度、G06Q50 候選類別橋
 - `course-notes.html`：先前六堂課深入圖解保留
@@ -25,6 +26,7 @@
 
 ## 發布邊界
 - 不包含原始專利、第三方摘要、文獻全文、人類審查包、私人關鍵字、個人或企業內部資料。
+- 30 篇清冊只公開書目 metadata、DOI／合法來源連結及取得狀態；本機取得的 5 份全文與接受稿未上傳網站，付費、403 或 WAF 失敗項目不冒充全文。
 - 正式網站已由 Vercel Production 部署：https://ai-decision-research.vercel.app/；GitHub Pages 未啟用，兩者是不同服務。
 - 2026-11-22 初版已經由 PR #8 合併至 `main`；本次圖解補強先在獨立 `docs/structural-hole-logic-20261122` 分支審查與發佈。
 - 舊歷史頁的文字與數值未被覆寫，只有新的導覽通知。
