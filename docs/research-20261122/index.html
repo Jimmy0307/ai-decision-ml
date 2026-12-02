@@ -1,5 +1,43 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AI × Decision教授教學網站：用文獻版、專利版和CPC版三種資料分開解釋低整合、結構洞、Burt指標、公式、實證結果和限制。"><title>三種資料看懂 AI × Decision｜文獻版・專利版・CPC 版</title><link rel="stylesheet" href="styles.css"></head><body><div class="top"><div class="wrap topbar"><a class="brand" href="index.html">AI × Decision · 教授圖解</a><nav class="nav" aria-label="主要版本"><a href="index.html" class="selected" aria-current="page">三種資料總覽</a><a href="literature.html">文獻版</a><a href="patent.html">專利版</a><a href="cpc.html">CPC 版</a><a href="advisor.html">教授決策</a></nav></div><header class="hero three-source-hero"><div class="wrap"><div class="eyebrow">Professor-friendly research overview · 2026-12-02</div><h1>先看文章，再看專利，最後看技術分類：我們到底發現了什麼？</h1><p><strong>文獻版</strong>看文章怎麼描述 AI 與決策；<strong>專利版</strong>看專利與公司的引用關係；<strong>CPC 版</strong>看技術分類及分類之間的共現。每個版本都先講一個生活例子，再講我們為什麼要分析、用了什麼資料、數字代表什麼、哪些事還不能下結論。公式會放在白話解釋旁邊。</p><div class="hero-links"><a href="#cross-dataset-results-20261202">12/02 八條資料研究結論</a><a href="#research-update-20261202">12/02 最新研究進度</a><a href="#choose-edition">選擇三種資料</a><a class="secondary" href="#professor-brief">我該怎麼跟老師說？</a></div></div></header></div>
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AI × Decision教授教學網站：用文獻版、專利版和CPC版三種資料分開解釋低整合、結構洞、Burt指標、公式、實證結果和限制。"><title>三種資料看懂 AI × Decision｜文獻版・專利版・CPC 版</title><link rel="stylesheet" href="styles.css"></head><body><div class="top"><div class="wrap topbar"><a class="brand" href="index.html">AI × Decision · 教授圖解</a><nav class="nav" aria-label="主要版本"><a href="index.html" class="selected" aria-current="page">三種資料總覽</a><a href="literature.html">文獻版</a><a href="patent.html">專利版</a><a href="cpc.html">CPC 版</a><a href="advisor.html">教授決策</a></nav></div><header class="hero three-source-hero"><div class="wrap"><div class="eyebrow">Professor-friendly research overview · 2026-12-02</div><h1>先看文章，再看專利，最後看技術分類：我們到底發現了什麼？</h1><p><strong>文獻版</strong>看文章怎麼描述 AI 與決策；<strong>專利版</strong>看專利與公司的引用關係；<strong>CPC 版</strong>看技術分類及分類之間的共現。每個版本都先講一個生活例子，再講我們為什麼要分析、用了什麼資料、數字代表什麼、哪些事還不能下結論。公式會放在白話解釋旁邊。</p><div class="hero-links"><a href="#measurement-question-20261202">教授討論：結構洞指標與新驗證</a><a href="#cross-dataset-results-20261202">12/02 八條資料研究結論</a><a href="#research-update-20261202">12/02 最新研究進度</a><a href="#choose-edition">選擇三種資料</a><a class="secondary" href="#professor-brief">我該怎麼跟老師說？</a></div></div></header></div>
 <main class="wrap main three-source-textbook">
+
+<section class="source-lesson" id="measurement-question-20261202" aria-labelledby="measurement-title">
+<div class="source-lesson-number">教授討論議題 · 2026-12-02 · 方法學延伸（探索性，非凍結判決）</div>
+<h2 id="measurement-title">結構洞到底應該用哪種指標識別？O/E、Burt 與後續方法的選擇</h2>
+<p><strong>待教授裁決：</strong> O/E 是相對期望連結強度，Burt 是焦點節點的非冗餘聯繫位置，兩者並非等價。既有理論提出多種連續測量，尚未從已讀文獻找到可跨所有網絡通用的「有洞／無洞」門檻。本研究不宜把不同指標當作同一構念的多數決，也不宜把 constraint 未顯著直接解釋為沒有拓撲開口。</p>
+<div class="research-story-path"><span>O/E：相對連結量</span><b>→</b><span>Open triad：觀察開口</span><b>→</b><span>Constraint／ES：節點位置</span><b>→</b><span>P/Q：機會與排他性</span><b>→</b><span>行為與價值：另外驗證</span></div>
+<h3>核心文獻與可執行方法</h3>
+<div class="edition-reference-table"><table><thead><tr><th>方法</th><th>文獻</th><th>測量對象與待驗證事項</th></tr></thead><tbody>
+<tr><td>O/E</td><td><a href="https://doi.org/10.1002/asi.21075">Van Eck &amp; Waltman (2009)</a>；<a href="https://doi.org/10.1103/PhysRevE.67.026126">Newman (2003)</a></td><td>觀察連結／期望連結。O/E &lt; 1 不等於沒有邊或具名仲介。</td></tr>
+<tr><td>M1／M2：開放三元組、Constraint、ES</td><td><a href="https://www.hup.harvard.edu/books/9780674843714">Burt (1992)</a>；<a href="https://doi.org/10.1016/j.socnet.2020.02.001">Everett &amp; Borgatti (2020)</a></td><td>經典基準。開口數、連結規模、權重集中、冗餘分開解讀。</td></tr>
+<tr><td>M3：Constraint 分解</td><td><a href="https://doi.org/10.1287/stsc.2024.0297">Johnson &amp; Sasson (2026), Reassessing Constraint’s Meaning</a></td><td>檢查 dyadic 與 structural 項對指標變異的貢獻；新研究提出七項分解。本次先驗證三項代數分解，非七項完整重現。</td></tr>
+<tr><td>M4：跨群仲介</td><td><a href="https://doi.org/10.2307/270949">Gould &amp; Fernandez (1989)</a></td><td>五種有向仲介角色。共同參與是無向，不可假造資訊流方向；重疊群組須另外定義。</td></tr>
+<tr><td>M5：P、Q、PQ</td><td><a href="https://doi.org/10.1287/stsc.2026.0799">Borgatti &amp; Everett (2026), Beyond Constraint</a>（9/25 accepted manuscript）</td><td>P 為焦點節點聯繫對象間的非相連配對數；Q 是這些配對的 1/c<sub>ij</sub> 平均，c 是全網共同鄰居數（含焦點節點）；PQ 為總排他性加權仲介。非行為或經濟價值。</td></tr>
+<tr><td>M6：二模網絡</td><td><a href="https://doi.org/10.1016/j.socnet.2018.04.001">Burchard &amp; Cornwell (2018)</a>；<a href="https://rdrr.io/cran/dream/man/netstats_tm_constraint.html">dream 實作文件</a></td><td>機構—計畫原始隸屬矩陣；避免投影產生人工 clique。二模與單模指標不能直接比較絕對值。</td></tr>
+</tbody></table></div>
+<h3>第一批實際執行：合成網絡公式檢查</h3>
+<p>枚舉五個有標籤節點的所有 2<sup>10</sup> = 1,024 個簡單無向圖，固定焦點 X，排除 64 個 X 孤立的圖。使用 NetworkX 的 constraint、effective_size，另獨立計算三項分解和 P/Q/PQ。檢查容差 10<sup>−10</sup>；對每個非孤立圖加入一條不接觸 X 的原本不存在的邊。</p>
+<div class="research-three-questions"><article><h3>公式一致性</h3><div class="edition-value">960／960</div><p>ES = 1 + 2P/d；C = D + 2Σ p<sub>Xj</sub>s<sub>j</sub> + Σ s<sub>j</sub>²，D = Σ p<sub>Xj</sub>²，s<sub>j</sub>=Σ p<sub>Xq</sub>p<sub>qj</sub>。兩項檢查均一致。</p></article><article><h3>P、PQ 單調性</h3><div class="edition-value">0／2,880</div><p>新增非 X 邊時，P 或 PQ 增加的違例均為零。</p></article><article><h3>Constraint 反向變化</h3><div class="edition-value">96／2,880</div><p>PQ 下降且 C 同時下降（較低 C 通常被解讀為較佳位置）；顯示二者不等價。非真實網絡誤判率。</p></article></div>
+<div class="edition-reference-table"><table><thead><tr><th>固定 X 連到 A、B</th><th>C</th><th>ES</th><th>P</th><th>Q</th><th>PQ</th></tr></thead><tbody><tr><td>A、B 不相連，無替代者</td><td>.500</td><td>2</td><td>1</td><td>1</td><td>1</td></tr><tr><td>另一 Y 亦連到 A、B</td><td>.500</td><td>2</td><td>1</td><td>.500</td><td>.500</td></tr><tr><td>A、B 直接相連（無 Y）</td><td>1.125</td><td>1</td><td>0</td><td>未定義</td><td>0</td></tr></tbody></table></div>
+<p>此為 12/02 新做的有限枚舉及公式檢查，不是 Johnson &amp; Sasson 的完整七項分解、不是原作者大規模模擬的重現，也不是對真實資料的確認性檢定。</p>
+<h3>第二批實際執行：CORDIS 六案的配對排他性</h3>
+<p>以教授報告 6c39d07 的 H1_H6_CASE_COMPARISON.csv 與第 5 章確認替代橋接者為不含 X 的其他共同鄰居。依 Borgatti &amp; Everett 的基本配對權重計算 1/(1+替代者數)。這不是完整 ego Q，因為只選了六個既知配對；也不是新全網重算。</p>
+<div class="edition-reference-table"><table><thead><tr><th>配對</th><th>其他共同鄰居</th><th>c（含 X）</th><th>配對排他權重</th><th>既有 L1/L2</th></tr></thead><tbody>
+<tr><td>H1</td><td>2</td><td>3</td><td>0.3333</td><td>確認／未支持（主要虛無無資訊量）</td></tr><tr><td>H2</td><td>2</td><td>3</td><td>0.3333</td><td>確認／未支持（主要虛無無資訊量）</td></tr><tr><td>H3</td><td>8</td><td>9</td><td>0.1111</td><td>確認／未支持</td></tr><tr><td>H4</td><td>39</td><td>40</td><td>0.0250</td><td>確認／未支持</td></tr><tr><td>H5</td><td>80</td><td>81</td><td>0.0123</td><td>敏感／未支持</td></tr><tr><td>H6</td><td>6</td><td>7</td><td>0.1429</td><td>確認／未支持</td></tr>
+</tbody></table></div>
+<p>六案移除 X 後仍有長度 2 的路徑；H1/H2 的排他權重高於其他四案，但不是唯一仲介。H5 在集團合併假設下閉合，不應把 PIC 層權重延伸到集團層。此項是事後描述性計算，無新增 p 值或 L2 PASS。</p>
+<h3>接下來的實驗邊界與教授決策</h3>
+<div class="edition-reference-table"><table><thead><tr><th>討論題</th><th>需要教授確認</th></tr></thead><tbody>
+<tr><td>1. 構念</td><td>主研究定義採局部拓撲開口、非冗餘位置、排他性仲介機會，或明確分層？L2 顯著是否只是「超出零模型」的額外證據，而非 L1 的必要條件？</td></tr>
+<tr><td>2. 指標</td><td>以 Burt C/ES 為基準，P/Q 為互補主分析，還是以 P/Q 作下一輪主要指標？如何處理二者矛盾？不以多數決判定。</td></tr>
+<tr><td>3. 零模型與門檻</td><td>保留原凍結零模型；另登錄固定 ego 計畫大小或投影度數的敏感度檢查，避免 NOMMON 支持域問題；是否以分層效應量及多重校正取代任意 cutoff？</td></tr>
+<tr><td>4. 網絡形式</td><td>CORDIS 原始二模與單模並行；有向引用／流程網絡使用適配仲介方法；功能及 CPC 分類不當行動者。</td></tr>
+<tr><td>5. 論文定位</td><td>是否以測量方法影響 AI × Decision 仲介識別為補充研究問題？需先做系統性文獻缺口比對，不宣稱首創。</td></tr>
+</tbody></table></div>
+<p><strong>執行狀態：</strong>M1/M2/M5 已完成合成網絡公式檢查；M3 三項分解完成，七項完整分解與條件虛無待做；M4、M6 尚未完整執行。CORDIS 僅完成六配對權重；全母體 P/Q、二模、八資料線的新增分析仍待完整原始網絡／權重／身分與時間資料。已查目前兩份上傳 ZIP，未發現 CORDIS、BPI、USFed、PatentsView、ASF/AIDev 或供應鏈的完整原始網絡。不得用舊報告摘要假裝新全量重跑。原研究與 MLP v2.2 未改動。</p>
+<p class="source-lesson-ref">來源：上述原始文獻與 DOI、6c39d07 的 H1_H6_CASE_COMPARISON.csv 及教授報告；新合成枚舉為本次獨立 Python/NetworkX 計算。P/Q 讀取作者 accepted manuscript §5，尚未驗證所有加權與長路徑變體。本頁為研究討論紀錄，不是新增確認性結論。</p>
+</section>
+
 
 <section class="source-lesson" id="cross-dataset-results-20261202" aria-labelledby="cross-results-title">
 <div class="source-lesson-number">12/02 完整研究結果 · 八條資料線 · 教授最終報告與原始資料重跑</div>
