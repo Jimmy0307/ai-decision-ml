@@ -3,12 +3,35 @@
 
 <section class="source-lesson" id="measurement-question-20261202" aria-labelledby="measurement-title">
 <div class="source-lesson-number">教授討論議題 · 2026-12-02 · 方法學延伸（探索性，非凍結判決）</div>
-<h2 id="measurement-title">結構洞到底應該用哪種指標識別？O/E、Burt 與後續方法的選擇</h2>
-<p><strong>待教授裁決：</strong> O/E 是相對期望連結強度，Burt 是焦點節點的非冗餘聯繫位置，兩者並非等價。既有理論提出多種連續測量，尚未從已讀文獻找到可跨所有網絡通用的「有洞／無洞」門檻。本研究不宜把不同指標當作同一構念的多數決，也不宜把 constraint 未顯著直接解釋為沒有拓撲開口。</p>
-<div class="research-story-path"><span>O/E：相對連結量</span><b>→</b><span>Open triad：觀察開口</span><b>→</b><span>Constraint／ES：節點位置</span><b>→</b><span>P/Q：機會與排他性</span><b>→</b><span>行為與價值：另外驗證</span></div>
 
-<div class="source-small-script"><p><strong>老師只需先決定這個問題：</strong> 我們要找的是兩個領域「連得少」、某人「跨越不相連的對象」、某人「擁有非冗餘聯繫」，還是某人「不容易被替代」？這幾種概念相關，但不同文獻的計算對象與答案不完全相同。以下以同一個五節點教學網絡比較，不需要先理解我們的實驗代號。</p></div>
-<h3>一張圖，所有文獻使用同一個例子</h3>
+<h2 id="measurement-title">老師，我們要用哪一種「結構洞」定義？</h2>
+<p>我們最初想知道 AI 和決策領域之間是不是存在缺口。跑完文獻、專利和組織網絡後，發現問題不只是有沒有洞，而是<strong>不同研究方法對「有洞」的操作化不一樣</strong>。以下先用最簡單的例子說明，最後再請老師選擇論文的主定義。</p>
+<h3>先不要看公式：三張圖就能看出問題</h3>
+<div class="research-three-questions">
+<article><h3>圖 A｜只有 X 能接起兩方</h3><svg viewBox="0 0 260 142" role="img" aria-label="X 連 A B，A B 不相連" xmlns="http://www.w3.org/2000/svg"><g stroke="#557a91" stroke-width="3" fill="none"><path d="M130 30 L35 82 M130 30 L225 82"/></g><g fill="#4c80b2"><circle cx="35" cy="82" r="17"/><circle cx="225" cy="82" r="17"/></g><circle cx="130" cy="30" r="17" fill="#188579"/><g font-family="system-ui,sans-serif" fill="white" text-anchor="middle" font-size="14" font-weight="700"><text x="35" y="87">A</text><text x="225" y="87">B</text><text x="130" y="35">X</text></g></svg><p>A、B 沒有直接關係；X 認識兩者，且沒有其他兩步仲介者。這是最直觀的結構洞仲介例子。</p></article>
+<article><h3>圖 B｜有兩個人可以接起兩方</h3><svg viewBox="0 0 260 142" role="img" aria-label="X Y 都連 A B" xmlns="http://www.w3.org/2000/svg"><g stroke="#557a91" stroke-width="3" fill="none"><path d="M130 30 L35 82 M130 30 L225 82"/><path d="M35 82 L130 123 L225 82"/></g><g fill="#4c80b2"><circle cx="35" cy="82" r="17"/><circle cx="225" cy="82" r="17"/></g><circle cx="130" cy="30" r="17" fill="#188579"/><circle cx="130" cy="123" r="16" fill="#7b8898"/><g font-family="system-ui,sans-serif" fill="white" text-anchor="middle" font-size="14" font-weight="700"><text x="35" y="87">A</text><text x="225" y="87">B</text><text x="130" y="35">X</text><text x="130" y="128">Y</text></g></svg><p>A、B 還是沒直接關係；X 和 Y 都認識兩者。洞仍在，但 X 不再獨占這個仲介位置。</p></article>
+<article><h3>圖 C｜兩方已經互相認識</h3><svg viewBox="0 0 260 142" role="img" aria-label="X 連 A B，A B 也相連" xmlns="http://www.w3.org/2000/svg"><g stroke="#557a91" stroke-width="3" fill="none"><path d="M130 30 L35 82 M130 30 L225 82"/><path d="M35 82 H225" stroke="#b7791f"/></g><g fill="#4c80b2"><circle cx="35" cy="82" r="17"/><circle cx="225" cy="82" r="17"/></g><circle cx="130" cy="30" r="17" fill="#188579"/><g font-family="system-ui,sans-serif" fill="white" text-anchor="middle" font-size="14" font-weight="700"><text x="35" y="87">A</text><text x="225" y="87">B</text><text x="130" y="35">X</text></g></svg><p>A、B 新增直接關係，X 不再跨越這個二元缺邊。若關係權重不等，仍需另外評估資訊是否重複。</p></article>
+</div>
+<p>這三張圖採無向、等權關係，都是教學例子。<strong>關鍵是 A→B：洞沒有消失，但 X 的仲介優勢可能變小。哪個指標能看出這個差別？</strong></p>
+<h3>不同文獻究竟在問什麼？</h3>
+<div class="edition-reference-table"><table><thead><tr><th>文獻／方法</th><th>用白話說</th><th>怎麼算</th><th>圖 A</th><th>圖 B</th><th>圖 C</th></tr></thead><tbody>
+<tr><td><strong>O/E</strong><br>Van Eck &amp; Waltman (2009)；Newman (2003)</td><td>兩領域的直接連結比預期少嗎？</td><td>實際連結數 ÷ 隨機期望數；此處只比較 A–B 直接邊。</td><td>0 條</td><td>0 條</td><td>1 條</td></tr>
+<tr><td><strong>Burt (1992)</strong><br>Effective Size（ES）</td><td>X 認識的人有多少不重複？</td><td>鄰居數 − 2×鄰居間邊數／鄰居數。</td><td>2</td><td>2</td><td>1</td></tr>
+<tr><td><strong>Burt (1992)</strong><br>Constraint（C）</td><td>X 的聯繫是否集中、重複，讓他受限？</td><td>直接投入與間接投入相加後平方，再加總。圖 A 每個投入 1/2。</td><td>.500</td><td>.500</td><td>1.125</td></tr>
+<tr><td><strong>Borgatti &amp; Everett (2026)</strong><br>P（機會）</td><td>X 有幾組不直接相連的聯繫對象？</td><td>逐組數 X 的鄰居之間缺了幾條邊。</td><td>1</td><td>1</td><td>0</td></tr>
+<tr><td><strong>Borgatti &amp; Everett (2026)</strong><br>Q（排他性）</td><td>這個機會有多少人可以替代 X？</td><td>每組缺邊取 1／共同鄰居數，再取平均。</td><td>1/1=1</td><td>1/2=.5</td><td>無開口，未定義</td></tr>
+</tbody></table></div>
+<p>第一列的 0、0、1 是直接觀察邊數，不是 O/E 數值；O/E 的完整期望計算見下方手算範例。Burt 的 ES 和 C 在圖 A、B 完全相同，但 Q 能區分兩者。這不是說 Burt 公式算錯，而是它們測量的面向不同。</p>
+<h3>為什麼現在又有學者要修改 Burt 的測量方式？</h3>
+<div class="source-lesson-pair"><div><strong>Johnson &amp; Sasson（2026）</strong><p>指出 Constraint 的實證變異往往很大部分來自認識多少人、投入是否集中，而未必是鄰居之間的缺邊。例：兩個完全不相連的鄰居，C=.5；二十個完全不相連的鄰居，C=.05。兩者同樣沒有鄰居間邊，卻因聯繫數不同而有不同 C。</p><p><a href="https://doi.org/10.1287/stsc.2024.0297">原文：Reassessing Constraint’s Meaning</a></p></div><div><strong>Borgatti &amp; Everett（2026）</strong><p>認為仲介機會和替代者稀缺程度應分開衡量。圖 A 和 B 都有一個開口，但只有圖 A 的 X 是唯一兩步仲介者。作者也提醒，不同仲介機制未必都適合 P、Q 或 PQ。</p><p><a href="https://doi.org/10.1287/stsc.2026.0799">原文：Beyond Constraint</a></p></div></div>
+<p>這是對測量方式的實際學術爭論，不代表結構洞理論沒有定義。<strong>目前我們查到的文獻並未提供一個適用於所有資料的統一分數門檻。</strong></p>
+<h3>回到我們的研究：原先跑出來的結果究竟代表什麼？</h3>
+<div class="edition-reference-table"><table><thead><tr><th>我們的發現</th><th>可以說什麼</th><th>不能說什麼</th></tr></thead><tbody><tr><td>文獻 16 組低整合</td><td>某些 AI × 決策功能組合少於期望。</td><td>16 個組織結構洞。</td></tr><tr><td>CORDIS 6 組開放三元組</td><td>觀察到圖 A／B 類型的局部缺邊與現有仲介位置（H5 對法人合併敏感）。</td><td>已證明企業有獨占位置或真的傳遞資訊。</td></tr><tr><td>具名 L2 檢定 0/6</td><td>在原本 constraint 零模型下，沒有具名案例通過統計門檻；NOMMON 檢定無區辨力。</td><td>六組拓撲開口不存在。</td></tr><tr><td>H1/H2 有 2 個其他共同鄰居</td><td>配對排他權重為 1/3，較其他四個案例高。</td><td>唯一仲介或整體 Q 已通過統計驗證。</td></tr></tbody></table></div>
+<h3>請老師決定：論文到底要研究哪一種問題？</h3>
+<div class="research-three-questions"><article><h3>方案 A｜經典 Burt</h3><p><strong>研究誰的聯繫較不冗餘。</strong> 以 C／ES 為主，P、Q 補充。需先決定比較基準及是否要求統計顯著。</p></article><article><h3>方案 B｜2026 仲介機會</h3><p><strong>研究誰能跨缺邊，以及誰較難被替代。</strong> 以 P／Q／PQ 為主，C／ES 為歷史對照。P&gt;0 表示觀察開口，不代表實際知識流或顯著異常。</p></article><article><h3>方案 C｜分開回答</h3><p><strong>先找領域低整合，再分析組織的開口、非冗餘及排他性。</strong> 各自下結論，不要求指標一致；行為及 MLP 另行驗證。</p></article></div>
+<div class="source-small-script"><p><strong>我們希望老師裁決：</strong> 如果 A、B 沒有直接連線，X 能接起兩者，但 Constraint 並不顯著，這篇論文要稱它為「觀察到的局部結構洞」，還是只稱為「開放三元組」，直到通過其他檢定？這是論文用詞、理論構念和實證門檻的選擇，而不是想找一個能產生更多顯著結果的算法。</p><p>補充文獻：<a href="https://www.hup.harvard.edu/books/9780674843714">Burt (1992)</a>、<a href="https://doi.org/10.1016/j.socnet.2020.02.001">Everett &amp; Borgatti (2020)</a>。Gould–Fernandez 是跨群角色分類，二模方法是資料結構適配；並非又兩個必須投票的有洞定義。</p></div>
+<p><a href="#measurement-worked-example">進階：查看同一五節點網絡的逐步手算、公式、全部文獻與實驗結果 ↓</a></p>
+<h3 id="measurement-worked-example">進階附錄｜一張五節點圖，各文獻完整手算</h3>
 <div class="source-lesson-grid"><figure class="source-lesson-diagram">
 <svg viewBox="0 0 620 290" role="img" aria-label="X 連 A B C，Y 連 A B，A 與 C 相連。A C 是 AI 組，B 是決策組，X Y 是整合組。" xmlns="http://www.w3.org/2000/svg">
 <rect x="12" y="48" width="150" height="216" rx="16" fill="#e6f0fb"/><rect x="458" y="48" width="150" height="216" rx="16" fill="#e1f3e9"/>
